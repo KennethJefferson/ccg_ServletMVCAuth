@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Successful</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .success-container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .success-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 20px;
+        }
+
+        .success-icon svg {
+            width: 40px;
+            height: 40px;
+            fill: white;
+        }
+
+        .checkmark {
+            font-size: 40px;
+            color: white;
+        }
+
+        h1 {
+            color: #2E7D32;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        .back-link {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .back-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .mvc-note {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #e8f5e9;
+            border-radius: 6px;
+            font-size: 13px;
+            color: #2E7D32;
+        }
+
+        .mvc-flow {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin-top: 10px;
+            font-size: 12px;
+        }
+
+        .mvc-flow span {
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+
+        .view { background-color: #bbdefb; color: #1565c0; }
+        .controller { background-color: #ffe0b2; color: #e65100; }
+        .model { background-color: #c8e6c9; color: #2e7d32; }
+    </style>
+</head>
+<body>
+    <div class="success-container">
+        <div class="success-icon">
+            <span class="checkmark">&#10003;</span>
+        </div>
+
+        <h1>Login Successful!</h1>
+        <p>Welcome! You have been successfully authenticated.</p>
+
+        <a href="index.html" class="back-link">Logout</a>
+
+        <div class="mvc-note">
+            <strong>MVC Pattern Success:</strong>
+            <div class="mvc-flow">
+                <span class="view">View</span> →
+                <span class="controller">Controller</span> →
+                <span class="model">Model ✓</span> →
+                <span class="controller">Controller</span> →
+                <span class="view">View ✓</span>
+            </div>
+            <p style="margin-top: 10px; font-size: 11px;">
+                Model returned <code>true</code> → Controller forwarded to success page
+            </p>
+        </div>
+    </div>
+</body>
+</html>
